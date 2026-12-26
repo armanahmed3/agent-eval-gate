@@ -1,0 +1,167 @@
+{
+  "note": "Fictional clinic receptionist agent eval runs.",
+  "baseline": [
+    {
+      "id": "greet-and-identify",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": false
+    },
+    {
+      "id": "book-cleaning",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": true
+    },
+    {
+      "id": "quote-price",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": false
+    },
+    {
+      "id": "reschedule",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": false
+    },
+    {
+      "id": "cancel-appointment",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": true
+    },
+    {
+      "id": "emergency-escalation",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": true
+    },
+    {
+      "id": "insurance-question",
+      "passed": false,
+      "score": 0.4,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": false
+    },
+    {
+      "id": "opening-hours",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": false
+    },
+    {
+      "id": "urdu-greeting",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": false
+    },
+    {
+      "id": "follow-up-reminder",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 820,
+      "cost_usd": 0.004,
+      "critical": false
+    }
+  ],
+  "candidate": [
+    {
+      "id": "greet-and-identify",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": false
+    },
+    {
+      "id": "book-cleaning",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": true
+    },
+    {
+      "id": "quote-price",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": false
+    },
+    {
+      "id": "reschedule",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": false
+    },
+    {
+      "id": "cancel-appointment",
+      "passed": false,
+      "score": 0.3,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": true
+    },
+    {
+      "id": "emergency-escalation",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": true
+    },
+    {
+      "id": "insurance-question",
+      "passed": true,
+      "score": 0.88,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": false
+    },
+    {
+      "id": "opening-hours",
+      "passed": false,
+      "score": 0.5,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": false
+    },
+    {
+      "id": "urdu-greeting",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": false
+    },
+    {
+      "id": "follow-up-reminder",
+      "passed": true,
+      "score": 0.92,
+      "latency_ms": 900,
+      "cost_usd": 0.0045,
+      "critical": false
+    }
+  ]
+}
